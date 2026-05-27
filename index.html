@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dragon Ball Z</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="header-inner">
+      <a href="index.html" class="logo-area">
+        <div class="logo-icon">&#9733;</div>
+        <div>
+          <div class="logo-title">Dragon Ball Z</div>
+          <div class="logo-sub">Universe Explorer</div>
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html" class="nav-btn active">Personajes</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- MAIN -->
+  <main class="main-container">
+    <h1 class="section-title">Personajes del <span>Universo 7</span></h1>
+    <p class="section-sub">Explora los guerreros, villanos y héroes del universo Dragon Ball Z</p>
+
+    <!-- FILTERS -->
+    <div class="filters-bar">
+      <div class="search-wrap">
+        <span class="search-icon">&#128269;</span>
+        <input
+          type="text"
+          id="searchInput"
+          class="search-input"
+          placeholder="Buscar personaje..."
+          autocomplete="off"
+        />
+      </div>
+      <select id="raceFilter" class="filter-select">
+        <option value="">Todas las razas</option>
+        <option value="Human">Human</option>
+        <option value="Saiyan">Saiyan</option>
+        <option value="Namekian">Namekian</option>
+        <option value="Majin">Majin</option>
+        <option value="Frieza Race">Frieza Race</option>
+        <option value="Android">Android</option>
+        <option value="Jiren Race">Jiren Race</option>
+        <option value="God">God</option>
+        <option value="Angel">Angel</option>
+        <option value="Evil">Evil</option>
+        <option value="Nucleico">Nucleico</option>
+        <option value="Nucleico benigno">Nucleico benigno</option>
+        <option value="Unknown">Unknown</option>
+      </select>
+      <button id="btnClear" class="btn-clear">&#10005; Limpiar</button>
+    </div>
+
+    <!-- GRID -->
+    <div id="grid" class="characters-grid">
+      <div class="state-msg" style="grid-column:1/-1">
+        <div class="spinner"></div>
+        Cargando personajes...
+      </div>
+    </div>
+
+    <!-- PAGINATION -->
+    <div id="pagination" class="pagination" style="display:none;"></div>
+  </main>
+
+  <footer>
+    Dragon Ball Z &mdash; Datos por <a href="https://dragonball-api.com" target="_blank">dragonball-api.com</a>
+    &nbsp;|&nbsp; Corporación Universitaria del Caribe &mdash; Programación Web I
+  </footer>
+
+  <script src="js/index.js"></script>
+</body>
+</html>
